@@ -1,0 +1,41 @@
+material:num-materials = 3
+#---------------------------------------------------
+# Material 1
+#---------------------------------------------------
+material[1]:material-name=Cu
+material[1]:damping-constant=1.0
+material[1]:atomic-spin-moment=0.7466391073787468 !muB
+material[1]:uniaxial-anisotropy-constant=0.0
+material[1]:material-element=Cu
+material[1]:initial-spin-direction = 0.0,0.0,1.0
+material[1]:uniaxial-anisotropy-direction = 0.0 , 0.0, 1.0
+# The following line is required for vampire 5 and later. 
+material[1]:unit-cell-category =  1
+#---------------------------------------------------
+#---------------------------------------------------
+# Material 2
+#---------------------------------------------------
+material[2]:material-name=Cu
+material[2]:damping-constant=1.0
+material[2]:atomic-spin-moment=0.7484352750112002 !muB
+material[2]:uniaxial-anisotropy-constant=0.0
+material[2]:material-element=Cu
+material[2]:initial-spin-direction = 0.0,0.0,1.0
+material[2]:uniaxial-anisotropy-direction = 0.0 , 0.0, 1.0
+# The following line is required for vampire 5 and later. 
+material[2]:unit-cell-category =  2
+#---------------------------------------------------
+#---------------------------------------------------
+# Material 3
+#---------------------------------------------------
+material[3]:material-name=Cu
+material[3]:damping-constant=1.0
+material[3]:atomic-spin-moment=0.7500336710024129 !muB
+material[3]:uniaxial-anisotropy-constant=0.0
+material[3]:material-element=Cu
+material[3]:initial-spin-direction = 0.0,0.0,1.0
+material[3]:uniaxial-anisotropy-direction = 0.0 , 0.0, 1.0
+# The following line is required for vampire 5 and later. 
+material[3]:unit-cell-category =  3
+#---------------------------------------------------
+# Interactions
